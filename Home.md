@@ -1,4 +1,9 @@
-# [LIVE DEMO](https://cordobares.netlify.app/) (ENTREGA FRONTEND) <<<<<<<<<<
+## [ENTREGA FRONTEND](https://cordobares.netlify.app/)
+
+## [VIDEO PRESENTACION](https://youtu.be/L-s3Y6JPtNI)
+
+
+**Registro de ceremonias**
 
 SPRINT 0:
 
