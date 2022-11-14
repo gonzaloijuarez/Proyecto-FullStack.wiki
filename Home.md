@@ -1,6 +1,6 @@
 ## [ENTREGA FRONTEND](https://cordobares.netlify.app/)
 
-## [VIDEO PRESENTACION](https://youtu.be/L-s3Y6JPtNI)
+## [VIDEO PRESENTACION](https://youtu.be/LNozsA2ggN4)
 
 
 **Registro de ceremonias**
